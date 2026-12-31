@@ -17,7 +17,7 @@ I am a computer science engineer who enjoys building innovative, user-friendly w
 
 ## Background
 
-- **2023**: Started a Master 2 in Computer Engineering at Université Grenoble Alpes
+- **2023 – 2024**: Master 2 in Computer Engineering, Université Grenoble Alpes
 - **2022 – 2023**: Freelance web developer
 - **2021 – 2022**: Software engineering internship (9 months)
 - **2017 – 2022**: Computer science engineering degree, École nationale supérieure d'informatique (ESI)
