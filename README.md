@@ -8,8 +8,8 @@ I am a computer science engineer who enjoys building innovative, user-friendly w
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github" alt="Total contributions and contribution graph for the last year" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&name=zeghmouri&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&name=zeghmouri&theme=github" alt="Total contributions and contribution graph for the last year" />
   </picture>
 </p>
 
