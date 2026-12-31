@@ -2,12 +2,32 @@
 
 <p align="center">Software engineer based in France, working on enterprise web and desktop software.</p>
 
-I have a computer science engineering degree and a background in freelance web development. I work across the stack, from user interfaces to backend services and databases.
+I am a computer science engineer who enjoys building innovative, user-friendly web applications. I work across the stack, from responsive interfaces to REST APIs and databases.
+
+## Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **Componly** | Landing website for a SaaS product, with pricing plans and a blog | Next.js, Prismic |
+| **Shukran** | Landing website for a mobile app, with a blog and recipes | React, Prismic |
+| **Weezee** | Responsive showcase website for an Android app | React |
+| **KPX Browser** | Showcase website presenting the product's features and pricing | |
+| **IT Talents** | Website for a training school, with a custom theme | WordPress, HTML, CSS |
+| **Road safety games** | Educational games platform, built as my final-year engineering project | Node.js, React |
+
+## Background
+
+- **2023**: Started a Master 2 in Computer Engineering at Université Grenoble Alpes
+- **2022 – 2023**: Freelance web developer
+- **2021 – 2022**: Software engineering internship (9 months)
+- **2017 – 2022**: Computer science engineering degree, École nationale supérieure d'informatique (ESI)
 
 ## Tech stack
 
 **Web**
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -20,6 +40,9 @@ I have a computer science engineering degree and a background in freelance web d
 
 **Backend and desktop**
 
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
