@@ -66,6 +66,7 @@ I am a computer science engineer who enjoys building innovative, user-friendly w
 
 ## Background
 
+- **2024 – Present**: Software engineer
 - **2023 – 2024**: Master 2 in Computer Engineering, Université Grenoble Alpes
 - **2022 – 2023**: Freelance web developer
 - **2021 – 2022**: Software engineering internship (9 months)
