@@ -4,17 +4,6 @@
 
 I am a computer science engineer who enjoys building innovative, user-friendly web applications. I work across the stack, from responsive interfaces to REST APIs and databases.
 
-## Projects
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| **Componly** | Landing website for a SaaS product, with pricing plans and a blog | Next.js, Prismic |
-| **Shukran** | Landing website for a mobile app, with a blog and recipes | React, Prismic |
-| **Weezee** | Responsive showcase website for an Android app | React |
-| **KPX Browser** | Showcase website presenting the product's features and pricing | |
-| **IT Talents** | Website for a training school, with a custom theme | WordPress, HTML, CSS |
-| **Road safety games** | Educational games platform, built as my final-year engineering project | Node.js, React |
-
 ## Background
 
 - **2023 – 2024**: Master 2 in Computer Engineering, Université Grenoble Alpes
