@@ -54,3 +54,19 @@ I am a computer science engineer who enjoys building innovative, user-friendly w
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github" alt="Total contributions and contribution graph for the last year" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=zeghmouri&hide_border=true&theme=github-dark-blue" />
+    <img src="https://streak-stats.demolab.com/?user=zeghmouri&hide_border=true" alt="Total contributions, current streak and longest streak" />
+  </picture>
+</p>
