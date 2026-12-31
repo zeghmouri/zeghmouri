@@ -4,12 +4,21 @@
 
 I am a computer science engineer who enjoys building innovative, user-friendly web applications. I work across the stack, from responsive interfaces to REST APIs and databases.
 
-## Background
+## GitHub activity
 
-- **2023 – 2024**: Master 2 in Computer Engineering, Université Grenoble Alpes
-- **2022 – 2023**: Freelance web developer
-- **2021 – 2022**: Software engineering internship (9 months)
-- **2017 – 2022**: Computer science engineering degree, École nationale supérieure d'informatique (ESI)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github" alt="Total contributions and contribution graph for the last year" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=zeghmouri&hide_border=true&theme=github-dark-blue" />
+    <img src="https://streak-stats.demolab.com/?user=zeghmouri&hide_border=true" alt="Total contributions, current streak and longest streak" />
+  </picture>
+</p>
 
 ## Tech stack
 
@@ -55,18 +64,9 @@ I am a computer science engineer who enjoys building innovative, user-friendly w
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
-## GitHub activity
+## Background
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeghmouri&theme=github" alt="Total contributions and contribution graph for the last year" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=zeghmouri&hide_border=true&theme=github-dark-blue" />
-    <img src="https://streak-stats.demolab.com/?user=zeghmouri&hide_border=true" alt="Total contributions, current streak and longest streak" />
-  </picture>
-</p>
+- **2023 – 2024**: Master 2 in Computer Engineering, Université Grenoble Alpes
+- **2022 – 2023**: Freelance web developer
+- **2021 – 2022**: Software engineering internship (9 months)
+- **2017 – 2022**: Computer science engineering degree, École nationale supérieure d'informatique (ESI)
